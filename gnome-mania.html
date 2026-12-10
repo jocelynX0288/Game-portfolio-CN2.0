@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gnome-Mania!｜游戏设计作品集</title>
+  
+  
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/case-study.css">
+  <script src="assets/project-media.js" defer></script>
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <a class="brand" href="about.html">JX<span style="color:var(--accent)">.</span> / 作品集</a>
+    <nav aria-label="主导航"><a href="about.html">关于我</a><a href="projects.html" aria-current="page">项目</a><a href="contact.html">联系</a></nav>
+  </header>
+  <main>
+    <section class="case-hero">
+      <h1>Gnome-Mania<span class="accent">!</span></h1>
+      <p>一款 2v2 圣诞派对游戏。跟对手比谁能滚出最大的雪球，成为圣诞老人最喜欢的小地精。快速收集礼物和积雪，跟队友配合投掷，干扰另一队。</p>
+      <ul class="tags" aria-label="类型"><li>PvP</li><li>派对游戏</li></ul>
+    </section>
+    <section class="demo" aria-label="项目演示">
+      <div class="media-frame">
+        <video aria-label="Gnome-Mania! 演示" data-video="gnome-mania/demo" playsinline controls preload="metadata" poster="assets/gnome-mania-cover.webp">
+          <source src="assets/gnome-mania-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+    <section class="section"><h2>项目信息</h2>
+<dl class="details">
+<div><dt>团队人数</dt><dd>5 人</dd></div>
+<div><dt>职责</dt><dd>游戏设计师兼美术</dd></div>
+<div><dt>引擎</dt><dd>Unity 6</dd></div>
+<div><dt>平台</dt><dd>PS5</dd></div>
+<div><dt>开发周期</dt><dd>2 周</dd></div>
+</dl>
+</section>
+    <section class="section"><h2>设计目标</h2>
+<p>让朋友们在互动中留下好玩的共同回忆。通过队友间的沟通和带劲的视觉反馈，让投掷这件事更好玩。</p>
+</section>
+<section class="section"><h2>核心玩法</h2>
+<p class="loop">滚雪球 → 捡礼物 → 瞄准投掷 → 调整位置</p>
+<div class="mechanic-intro"><h3>让两名队友都参与投掷</h3><p>操控移动的玩家负责调整视角和瞄准，投掷的玩家决定什么时候松手扔出礼物。设计上的挑战是让两名玩家都有决策空间。走到好位置后，队友就有机会抓住时机，完成一次投掷。</p></div><h3>四种强化道具</h3>
+<div class="figure-grid power-ups">
+<figure>
+      <div class="media-frame">
+        <video aria-label="铃铛" data-video="gnome-mania/jingle-bell" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-jingle-bell.webp">
+          <source src="assets/gnome-mania-jingle-bell.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>铃铛</strong>让对手跳舞。</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="热巧克力" data-video="gnome-mania/hot-chocolate" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-hot-chocolate.webp">
+          <source src="assets/gnome-mania-hot-chocolate.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>热巧克力</strong>瞬间融化积雪。</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="蛋酒" data-video="gnome-mania/eggnog" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-eggnog.webp">
+          <source src="assets/gnome-mania-eggnog.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>蛋酒</strong>让对手喝醉。</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="泰迪熊" data-video="gnome-mania/teddy-bear" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-teddy-bear.webp">
+          <source src="assets/gnome-mania-teddy-bear.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>泰迪熊</strong>倒计时结束后爆炸。</figcaption>
+    </figure>
+</div>
+</section>
+<section class="section"><h2>设计挑战</h2>
+<div class="challenge">
+  <h3>让投掷更多样</h3>
+  <p>最初的版本只能扔雪球，目标是尽量多击中对方。玩家大部分时间都在收集雪再扔出去，玩起来像一款简单的射击游戏。后来我们把雪球替换成五种圣诞礼物，每种礼物命中后的效果都不一样。</p>
+</div>
+<div class="challenge">
+  <h3>让玩家看懂每种礼物的效果</h3>
+  <p>一开始，五种礼物的模型各不相同，但玩家看不出它们各有什么作用。我们加了界面状态提示、文字弹窗、不同的地精反应和全屏特效。</p>
+</div>
+</section>
+<section class="section"><h2>下一步想测试什么</h2>
+<p>让投掷更有策略。普通投掷不消耗资源，强化投掷则会消耗自己雪球的一部分，让玩家权衡风险和收益。</p>
+</section>
+<section class="section"><h2>我的贡献</h2>
+<p><strong>美术。</strong> 制作关键视觉素材，包括界面特效和雪球滚过雪地时的视觉效果。</p>
+<p><strong>游戏设计。</strong> 设计对抗玩法与强化道具的效果。</p>
+</section>
+  </main>
+  <footer class="case-footer"><a href="projects.html">全部项目</a></footer>
+</div>
+</body>
+</html>
