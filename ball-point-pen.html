@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>圆珠笔｜游戏设计作品集</title>
+  
+  
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/case-study.css">
+  <script src="assets/project-media.js" defer></script>
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <a class="brand" href="about.html">JX<span style="color:var(--accent)">.</span> / 作品集</a>
+    <nav aria-label="主导航"><a href="about.html">关于我</a><a href="projects.html" aria-current="page">项目</a><a href="contact.html">联系</a></nav>
+  </header>
+  <main>
+    <section class="case-hero">
+      <h1>圆珠笔<span class="accent">.</span></h1>
+      <p>化身圆珠笔尖的小球，在房间里滚动，留下一道道彩色轨迹。拉远视角，就能看到你创作的三维作品。</p>
+      <ul class="tags" aria-label="类型"><li>创意沙盒</li></ul>
+    </section>
+    <section class="demo" aria-label="项目演示">
+      <div class="media-frame">
+        <video aria-label="圆珠笔演示" data-video="ball-point-pen/demo" playsinline controls preload="metadata" poster="assets/ball-point-pen-cover.webp">
+          <source src="assets/ball-point-pen-demo.mp4#t=30" type="video/mp4">
+        </video>
+      </div>
+    </section>
+    <section class="section"><h2>项目信息</h2>
+<dl class="details">
+<div><dt>团队人数</dt><dd>5 人</dd></div>
+<div><dt>职责</dt><dd>游戏设计师兼美术</dd></div>
+<div><dt>引擎</dt><dd>Unity 6</dd></div>
+<div><dt>平台</dt><dd>街机控制器</dd></div>
+<div><dt>开发周期</dt><dd>1 周</dd></div>
+</dl>
+</section>
+    <section class="section"><h2>设计目标</h2>
+<p>这是一项以 Mattress Factory 美术馆为灵感的体验。我希望观众在游玩的过程中，就能感受到自己亲手创作了一件作品。我也希望他们借此体会杰克逊·波洛克、草间弥生和皮特·蒙德里安的艺术风格，并观察同一件作品在二维和三维视角下有何不同。</p>
+</section>
+<section class="section"><h2>玩法机制</h2>
+<p class="loop">滚动绘画 → 穿过传送门换色 → 翻转房间 → 从二维和三维视角欣赏作品</p>
+
+<div class="figure-grid">
+<figure>
+      <div class="media-frame">
+        <video aria-label="滚动绘画。" data-video="ball-point-pen/roll" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-roll.webp">
+          <source src="assets/ball-point-pen-roll.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>滚动绘画</strong>
+        用街机控制器的轨迹球带动小球滚动，留下笔迹，按下按钮就能泼洒颜料。整个房间都是你的画布。每组同色传送门都会随机高亮其中一个，提示小球会从哪里出来。</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="混合颜色。" data-video="ball-point-pen/blend" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-blend.webp">
+          <source src="assets/ball-point-pen-blend.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>混合颜色</strong>
+        小球进入不同颜色的传送门时，会像在调色盘上混合颜料一样改变颜色。</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="翻转房间。" data-video="ball-point-pen/flip" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-flip.webp">
+          <source src="assets/ball-point-pen-flip.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>翻转房间</strong>
+        小球碰到房间边缘时，房间会翻转，重力方向也会改变。</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="展示作品。" data-video="ball-point-pen/reveal" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-reveal.webp">
+          <source src="assets/ball-point-pen-reveal.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>展示作品</strong>
+        从二维和三维视角观看你的作品。转动轨迹球，还可以从不同角度观察三维作品。</figcaption>
+    </figure>
+</div>
+</section>
+<section class="section"><h2>设计挑战</h2>
+<p>第一个原型只有一个房间。试玩时，我们发现测试者一看到完整作品，就会立刻想下次可以怎么画。于是我们做了三个逐步推进的房间。每个房间都提供更多画法，同时给玩家留出空间，让他们自己决定想画什么。</p>
+</section>
+<section class="section"><h2>下一步想测试什么</h2>
+<p class="test-date"></p>
+<p>让跳跃更有表现力。测试更高、更明显的跳跃，看看观众会不会主动用它画出自己想要的弧线，同时仍能利用传送门抵达新的表面。</p>
+</section>
+<section class="section"><h2>我的贡献</h2>
+<p>作为玩法负责人，我设计了重力翻转的房间，布置了错落分布的传送门，并协助团队通过 A/B 测试选定重力机制的版本。我研究了杰克逊·波洛克富有动作感的笔迹、草间弥生笔下重复出现的元素，以及皮特·蒙德里安作品中的构图平衡，思考观众能通过运动创造什么。</p>
+</section>
+  </main>
+  <footer class="case-footer"><a href="projects.html">全部项目</a></footer>
+</div>
+</body>
+</html>
